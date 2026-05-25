@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Verde Alpi",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/verde-alpi-250x250.jpg"
+  },
+  {
+    "name": "Rosso Verona",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/rosso-verona-250x250.jpg"
+  },
+  {
+    "name": "Rojo Coralito",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/rojo-coralito-250x250.jpg"
+  },
+  {
+    "name": "Negro Marquina",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/negro-marquina-250x250.jpg"
+  },
+  {
+    "name": "Marron Emperador Dark",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/marron_emperador_dark-250x250.jpg"
+  },
+  {
+    "name": "Giallo Imperial Anticato",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/giallo-imperial-anticato-250x250.jpg"
+  },
+  {
+    "name": "Crema Novo Extra",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/crema-novo-extra-250x250.jpg"
+  },
+  {
+    "name": "Blanco Perlino",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/blanco-perlino.jpg"
+  },
+  {
+    "name": "Blanco Carrara Extra",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/blanco-carrara-extra-250x250.jpg"
+  },
+  {
+    "name": "Blanco Carrara",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/blanco-carrara-e1530308418356-250x250.jpg"
+  },
+  {
+    "name": "Gialo Imperial",
+    "category": "Mármol",
+    "image_url": "https://www.mundomarmol.cl/wp-content/uploads/2018/10/gialo-imperial-250x250.jpg"
+  }
+]

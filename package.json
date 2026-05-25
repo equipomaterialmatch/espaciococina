@@ -1,0 +1,17 @@
+{
+    "name": "espacio-closet-y-cocina",
+    "version": "1.0.0",
+    "description": "Espacio Closet y Cocina - Premium Custom Furniture",
+    "main": "index.html",
+    "scripts": {
+        "start": "serve . -p $PORT"
+    },
+    "dependencies": {
+        "@google/genai": "^1.42.0",
+        "@insforge/sdk": "^1.1.5",
+        "@supabase/supabase-js": "^2.97.0",
+        "puppeteer": "^24.37.5",
+        "serve": "^14.2.1",
+        "xlsx": "^0.18.5"
+    }
+}

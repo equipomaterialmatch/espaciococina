@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador 3D | Espacio Closet y Cocina</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="intranet.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Bulk Upload Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body class="intranet-body">
+
+    <div id="loginSection">
+        <div class="login-card">
+            <h2>Acceso Administrador</h2>
+            <form id="loginForm">
+                <div class="form-group"><label>Usuario</label><input type="text" id="username" placeholder="admin"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label>Contraseña</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" required>
+                        <i class="fa-solid fa-eye toggle-password" id="togglePassword"
+                            onclick="togglePasswordVisibility()"></i>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Entrar</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="dashboardSection" class="dashboard-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-brand">EC</div>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" title="Visualizador 3D">
+                    <i class="fa-solid fa-cube"></i><span class="nav-label">Visor 3D</span>
+                </button>
+                <button class="nav-item" onclick="window.location.href='intranet.html'" title="Volver a Intranet">
+                    <i class="fa-solid fa-house"></i><span class="nav-label">Intranet</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="settings-menu-container">
+                    <button class="nav-item" id="settingsToggle" title="Configuración">
+                        <i class="fa-solid fa-gear"></i>
+                    </button>
+                    <div class="settings-dropdown" id="settingsDropdown">
+                        <a href="index.html" class="dropdown-item">
+                            <i class="fa-solid fa-house"></i> Ir al sitio web
+                        </a>
+                        <button onclick="openConfigModal()" class="dropdown-item">
+                            <i class="fa-solid fa-sliders"></i> Ajustes
+                        </button>
+                        <hr>
+                        <button onclick="logout()" class="dropdown-item logout-item">
+                            <i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión
+                        </button>
+                    </div>
+                </div>
+                <div id="demoIndicator" class="demo-badge" style="display:none; margin-top:8px;">
+                    DEMO
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content (Right Side) -->
+        <div class="main-content" style="padding:0;">
+            <div id="visualizerSection" class="dashboard-section active"
+                style="display:flex; height:100vh; overflow:hidden; gap:20px; padding:20px;">
+
+                <!-- Controls Sidebar -->
+                <div class="visualizer-controls"
+                    style="width: 320px; background: white; border-radius: 20px; padding: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); overflow-y:auto; flex-shrink:0; display: flex; flex-direction: column;">
+                    <div style="margin-bottom: 24px;">
+                        <span class="text-xs font-black text-orange-500 uppercase tracking-widest">Moodboard 3D</span>
+                        <h2 class="text-2xl font-bold text-slate-800 mt-1">Propuesta Visual</h2>
+                        <p class="text-sm text-slate-500 mt-2">Sube un render base y selecciona los materiales de tu
+                            inventario para presentar al cliente.</p>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">1. Imagen
+                            Principal (Render)</label>
+                        <div class="relative w-full h-32 border-2 border-dashed border-slate-300 rounded-xl flex flex-col items-center justify-center bg-slate-50 cursor-pointer overflow-hidden transition-colors hover:border-orange-400 hover:bg-orange-50"
+                            id="renderUploadArea">
+                            <input type="file" id="renderImgFile" accept="image/*"
+                                class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
+                            <i class="fa-solid fa-cloud-arrow-up text-3xl text-slate-400 mb-2"
+                                id="renderUploadIcon"></i>
+                            <span class="text-sm font-semibold text-slate-600" id="renderUploadText">Subir Render (.jpg,
+                                .png)</span>
+                        </div>
+                        <button id="btnRemoveRender" style="display:none;"
+                            class="mt-2 text-xs text-red-500 hover:text-red-700 font-semibold w-full text-center">Eliminar
+                            Render</button>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">2. Muebles
+                            Altos</label>
+                        <div id="grid-high" class="grid grid-cols-4 gap-2 max-h-48 overflow-y-auto pr-1">
+                            <!-- Swatches injected via JS -->
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">3. Muebles
+                            Bajos</label>
+                        <div id="grid-low" class="grid grid-cols-4 gap-2 max-h-48 overflow-y-auto pr-1">
+                            <!-- Swatches injected via JS -->
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">4. Cubierta
+                            (Mesón)</label>
+                        <div id="grid-top" class="grid grid-cols-4 gap-2 max-h-48 overflow-y-auto pr-1">
+                            <!-- Swatches injected via JS -->
+                        </div>
+                    </div>
+
+                    <div class="mt-auto pt-6 text-center">
+                        <button onclick="exportMoodboard()" class="btn btn-primary w-full shadow-lg"
+                            style="border-radius: 12px; height: 48px;">
+                            <i class="fa-solid fa-download mr-2"></i> Descargar Imagen
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main Viewport (Moodboard) -->
+                <div class="visualizer-viewport relative"
+                    style="flex: 1; background: #e2e8f0; border-radius: 20px; overflow:hidden; display:flex; justify-content:center; align-items:center;">
+
+                    <!-- Base Render Placeholder -->
+                    <div id="renderPlaceholder" class="text-center">
+                        <i class="fa-solid fa-image text-6xl text-slate-400 mb-4 opacity-50"></i>
+                        <h3 class="font-bold text-slate-500 text-xl">Sin Render</h3>
+                        <p class="text-slate-400 text-sm mt-2">Sube una imagen desde el panel lateral</p>
+                    </div>
+
+                    <!-- Render Image -->
+                    <img id="mainRenderImage" src=""
+                        style="display:none; width: 100%; height: 100%; object-fit: contain; position: absolute; top:0; left:0; z-index:1;">
+
+                    <!-- Material Swatches Overlay -->
+                    <div class="absolute bottom-6 left-1/2 transform -translate-x-1/2 flex gap-4 z-10"
+                        id="swatchesContainer">
+                        <!-- Swatches injected via JS -->
+                    </div>
+
+                </div>
+            </div>
+        </div> <!-- end .main-content -->
+    </div>
+    </div>
+    </div>
+
+    <!-- No extra modals needed for visualizer -->
+
+    <script type="module">
+        import { createClient } from 'https://esm.sh/@insforge/sdk@latest';
+
+        const API_BASE_URL = 'https://tkpv97yh.eu-central.insforge.app';
+        const ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3OC0xMjM0LTU2NzgtOTBhYi1jZGVmMTIzNDU2NzgiLCJlbWFpbCI6ImFub25AaW5zZm9yZ2UuY29tIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE1MjAzNzB9.2skCP3BNPeWV5nObZSrjWVxXRrnQGN-QqWnB4FmsWnk';
+
+        const insforge = createClient({ baseUrl: API_BASE_URL, anonKey: ANON_KEY });
+        // Simple visibility setup
+        document.getElementById('loginSection').style.display = 'flex';
+        document.getElementById('dashboardSection').classList.remove('active');
+
+        // Login Submit
+        document.getElementById('loginForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const user = document.getElementById('username').value.trim().toLowerCase();
+            const pass = document.getElementById('password').value.trim();
+
+            if (user === 'espaciococina' && pass === 'espaciococina') {
+                const sound = document.getElementById('soundLoginSuccess');
+                if (sound) {
+                    sound.currentTime = 0;
+                    sound.play().catch(e => console.log('Audio error:', e));
+                }
+                document.getElementById('loginSection').style.display = 'none';
+                document.getElementById('dashboardSection').classList.add('active');
+            } else {
+                alert('Error de credenciales');
+            }
+        });
+
+        // Logout
+        window.logout = function () {
+            const sound = document.getElementById('soundLogout');
+            if (sound) {
+                sound.currentTime = 0;
+                sound.play().catch(e => console.log('Audio error:', e));
+            }
+            document.getElementById('dashboardSection').classList.remove('active');
+            document.getElementById('loginSection').style.display = 'flex';
+        };
+
+        // MOODBOARD LOGIC
+        let doorsData = [];
+        let countertopsData = [];
+
+        async function fetchInventory() {
+            try {
+                // Fetch Doors
+                const doorsRes = await insforge.database.from('materials_doors').select('*').order('name', { ascending: true });
+                if (doorsRes.error) throw doorsRes.error;
+                doorsData = doorsRes.data || [];
+
+                // Fetch Countertops
+                const qQuartz = await insforge.database.from('materials_quartz').select('*');
+                const qGranite = await insforge.database.from('materials_granite').select('*');
+                const qMarble = await insforge.database.from('materials_marble').select('*');
+
+                countertopsData = [
+                    ...(qQuartz.data || []),
+                    ...(qGranite.data || []),
+                    ...(qMarble.data || [])
+                ].sort((a, b) => a.name.localeCompare(b.name));
+
+                populateSelects();
+            } catch (err) {
+                console.error("Error cargando inventario:", err);
+            }
+        }
+
+        // Global state for selected materials
+        const selectedMaterials = { high: null, low: null, top: null };
+
+        function populateSelects() {
+            const renderGrid = (gridId, data, category) => {
+                const grid = document.getElementById(gridId);
+                if (!grid) return;
+                grid.innerHTML = '';
+
+                data.forEach(item => {
+                    const btn = document.createElement('button');
+                    btn.className = 'w-14 h-14 rounded-xl border border-slate-200 hover:border-orange-400 hover:shadow-md transition-all overflow-hidden relative flex-shrink-0';
+                    btn.title = item.name;
+                    btn.onclick = () => selectMaterial(category, item, btn);
+
+                    // Add background or placeholder
+                    if (item.image_url) {
+                        btn.style.backgroundImage = `url('${item.image_url}')`;
+                        btn.style.backgroundSize = 'cover';
+                        btn.style.backgroundPosition = 'center';
+                    } else {
+                        btn.classList.add('bg-slate-100', 'flex', 'items-center', 'justify-center');
+                        btn.innerHTML = '<i class="fa-solid fa-image text-slate-400"></i>';
+                    }
+
+                    grid.appendChild(btn);
+                });
+            };
+
+            renderGrid('grid-high', doorsData, 'high');
+            renderGrid('grid-low', doorsData, 'low');
+            renderGrid('grid-top', countertopsData, 'top');
+        }
+
+        function selectMaterial(category, item, btnElement) {
+            // Update selected state
+            selectedMaterials[category] = item;
+
+            // Highlight selected button
+            const grid = document.getElementById(`grid-${category}`);
+            const buttons = grid.querySelectorAll('button');
+            buttons.forEach(b => {
+                b.classList.remove('border-orange-500', 'ring-2', 'ring-orange-200');
+                b.classList.add('border-slate-200');
+            });
+
+            btnElement.classList.remove('border-slate-200');
+            btnElement.classList.add('border-orange-500', 'ring-2', 'ring-orange-200');
+
+            updateSwatches();
+        }
+
+        function updateSwatches() {
+            const container = document.getElementById('swatchesContainer');
+            if (!container) return;
+            container.innerHTML = ''; // clear
+
+            const parts = [
+                { id: 'high', label: 'Altos' },
+                { id: 'low', label: 'Bajos' },
+                { id: 'top', label: 'Cubierta' }
+            ];
+
+            parts.forEach(part => {
+                const item = selectedMaterials[part.id];
+                if (item) {
+                    const imgUrl = item.image_url;
+                    const name = item.name;
+
+                    // Create Swatch Card
+                    const swatch = document.createElement('div');
+                    swatch.className = 'bg-white shadow-xl rounded-xl p-3 flex items-center gap-3 transition-transform hover:-translate-y-1';
+
+                    const swatchImg = document.createElement('div');
+                    swatchImg.className = 'w-12 h-12 rounded-lg bg-slate-200 border border-slate-100 flex-shrink-0';
+                    if (imgUrl) {
+                        swatchImg.style.backgroundImage = `url('${imgUrl}')`;
+                        swatchImg.style.backgroundSize = 'cover';
+                        swatchImg.style.backgroundPosition = 'center';
+                    } else {
+                        swatchImg.innerHTML = '<i class="fa-solid fa-image text-slate-400 w-full h-full flex items-center justify-center"></i>';
+                    }
+
+                    const textDiv = document.createElement('div');
+                    const labelSpan = document.createElement('span');
+                    labelSpan.className = 'block text-[10px] font-bold text-orange-500 uppercase tracking-wider mb-0.5';
+                    labelSpan.innerText = part.label;
+
+                    const nameSpan = document.createElement('span');
+                    nameSpan.className = 'block text-sm font-semibold text-slate-800 leading-tight whitespace-nowrap overflow-hidden text-ellipsis';
+                    nameSpan.style.maxWidth = '120px';
+                    nameSpan.innerText = name;
+
+                    textDiv.appendChild(labelSpan);
+                    textDiv.appendChild(nameSpan);
+
+                    swatch.appendChild(swatchImg);
+                    swatch.appendChild(textDiv);
+
+                    container.appendChild(swatch);
+                }
+            });
+        }
+
+        // Handle Render Upload
+        document.getElementById('renderImgFile')?.addEventListener('change', function (e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function (event) {
+                const base64Src = event.target.result;
+                const renderImg = document.getElementById('mainRenderImage');
+                const placeholder = document.getElementById('renderPlaceholder');
+                const btnRemove = document.getElementById('btnRemoveRender');
+
+                renderImg.src = base64Src;
+                renderImg.style.display = 'block';
+                placeholder.style.display = 'none';
+                btnRemove.style.display = 'block';
+
+                // Update upload area style to show success
+                const uploadArea = document.getElementById('renderUploadArea');
+                uploadArea.classList.add('border-orange-500', 'bg-orange-50');
+                uploadArea.classList.remove('border-slate-300', 'bg-slate-50');
+                document.getElementById('renderUploadText').innerText = 'Render Cargado';
+                document.getElementById('renderUploadIcon').className = 'fa-solid fa-circle-check text-3xl text-orange-500 mb-2';
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Handle Render Removal
+        document.getElementById('btnRemoveRender')?.addEventListener('click', function () {
+            document.getElementById('renderImgFile').value = '';
+            document.getElementById('mainRenderImage').style.display = 'none';
+            document.getElementById('renderPlaceholder').style.display = 'block';
+            this.style.display = 'none';
+
+            const uploadArea = document.getElementById('renderUploadArea');
+            uploadArea.classList.remove('border-orange-500', 'bg-orange-50');
+            uploadArea.classList.add('border-slate-300', 'bg-slate-50');
+            document.getElementById('renderUploadText').innerText = 'Subir Render (.jpg, .png)';
+            document.getElementById('renderUploadIcon').className = 'fa-solid fa-cloud-arrow-up text-3xl text-slate-400 mb-2';
+        });
+
+        // Initialize Data on Load
+        document.addEventListener('DOMContentLoaded', fetchInventory);
+
+        // Export Function
+        window.exportMoodboard = function () {
+            const viewport = document.querySelector('.visualizer-viewport');
+            const btn = document.querySelector('button[onclick="exportMoodboard()"]');
+
+            // Visual feedback
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin mr-2"></i> Exportando...';
+            btn.disabled = true;
+
+            // Optional timeout to allow any hover states to clear
+            setTimeout(() => {
+                html2canvas(viewport, {
+                    useCORS: true,
+                    allowTaint: true,
+                    backgroundColor: '#e2e8f0',
+                    scale: 2 // Export at 2x resolution for better quality
+                }).then(canvas => {
+                    const link = document.createElement('a');
+                    link.download = 'Propuesta-Mobiliario.png';
+                    link.href = canvas.toDataURL('image/png');
+                    link.click();
+
+                    btn.innerHTML = originalText;
+                    btn.disabled = false;
+                }).catch(err => {
+                    console.error("Error al exportar:", err);
+                    alert("No se pudo generar la imagen. Es posible que algunas texturas externas bloqueen la captura (CORS).");
+                    btn.innerHTML = originalText;
+                    btn.disabled = false;
+                });
+            }, 300);
+        };
+
+        // PASSWORD TOGGLE
+        window.togglePasswordVisibility = function () {
+            const passwordInput = document.getElementById('password');
+            const toggleIcon = document.getElementById('togglePassword');
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleIcon.classList.remove('fa-eye');
+                toggleIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordInput.type = 'password';
+                toggleIcon.classList.remove('fa-eye-slash');
+                toggleIcon.classList.add('fa-eye');
+            }
+        };
+
+        // Ensure Settings Dropdown toggle works
+        document.getElementById('settingsToggle')?.addEventListener('click', (e) => {
+            e.stopPropagation();
+            document.getElementById('settingsDropdown').classList.toggle('active');
+        });
+
+        document.addEventListener('click', () => {
+            const drop = document.getElementById('settingsDropdown');
+            if (drop) drop.classList.remove('active');
+        });
+    </script>
+    <!-- File Preview Lightbox -->
+    <div id="filePreviewOverlay" class="file-preview-overlay" onclick="if(event.target===this)closeFilePreview()">
+        <div class="file-preview-box">
+            <div class="file-preview-header">
+                <span class="preview-title" id="previewFileName"></span>
+                <div class="preview-actions">
+                    <a id="previewDownloadLink" href="#" target="_blank" title="Abrir en nueva pestaña"><i
+                            class="fa-solid fa-external-link"></i></a>
+                    <button onclick="closeFilePreview()" title="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+            </div>
+            <div class="file-preview-body" id="previewBody"></div>
+        </div>
+    </div>
+
+    <audio id="soundLoginSuccess" src="Sonidos/Email Enviado.mp3" preload="auto"></audio>
+    <audio id="soundLogout" src="Sonidos/cerrar chat.mp3" preload="auto"></audio>
+</body>
+
+</html>

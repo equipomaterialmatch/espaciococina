@@ -1,0 +1,762 @@
+[
+  {
+    "name": "Melamina Cocoa Vesto 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1438-300x300.jpg"
+  },
+  {
+    "name": "Melamina Lino Chiaro Vesto 2500x1830x18mm",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1431-300x300.jpg"
+  },
+  {
+    "name": "Melamina  Alaska Vesto 2500x1830x18mm",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1429-300x300.jpg"
+  },
+  {
+    "name": "Melamina Caramel Vesto 18x183x250",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0915-300x300.jpg"
+  },
+  {
+    "name": "Melamina Taupe Ultra Mate Vesto 18x1830x2500  Velvet",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0727-300x300.jpg"
+  },
+  {
+    "name": "Melamina Himalaya Ultra Mate Vesto 18x1830x2500  Velvet",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0726-300x300.jpg"
+  },
+  {
+    "name": "Melamina Carbón Ultra Mate Vesto 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0724-300x300.jpg"
+  },
+  {
+    "name": "Melamina Uyuni Arena 18x915x2500 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1910-300x300.jpg"
+  },
+  {
+    "name": "Melamina Uyuni Arena 18x1830x1250 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1910-300x300.jpg"
+  },
+  {
+    "name": "Melamina Gris Ceniza 18x1830x2500  Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1920-300x300.jpg"
+  },
+  {
+    "name": "Melamina Uyuni Arena 18x1830x2500 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1910-300x300.jpg"
+  },
+  {
+    "name": "Melamina Nogal Biloba 18x1830x2500 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1900-300x300.jpg"
+  },
+  {
+    "name": "Melamina Manglar 18x1830x2500 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1890-300x300.jpg"
+  },
+  {
+    "name": "Melamina Cipres Dorado 18x1830x2500 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1880-300x300.jpg"
+  },
+  {
+    "name": "Melamina Terracota 18x1830x2500 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1870-300x300.jpg"
+  },
+  {
+    "name": "Melamina Boreal 18x1830x2500 Nuevo Masisa",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL1860-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Colina Naturale matt 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1850-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Valle Naturale matt 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1841-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Sierra Textone  18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1830-1-300x300.png"
+  },
+  {
+    "name": "Melamina Mdp Cumbre Textone 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1820-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Nogal Africano Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/46673-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Magma 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78R97-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Cantera 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1655-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Fibra 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1654-300x300.webp"
+  },
+  {
+    "name": "Melamina Mdp Savia 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78S27-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Bosco 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78S15-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Visón Ts 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1509-300x300.jpg"
+  },
+  {
+    "name": "Melamina Teca Italia Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78943-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Farola Naturale 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78O35-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Cava Naturale 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78O29-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Fogón Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1118-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Mortero Naturale 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78O11-300x300.jpg"
+  },
+  {
+    "name": "Melamina Roble Antracita Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/45946-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Olmo Alpino Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/45950-300x300.jpg"
+  },
+  {
+    "name": "Melamina Nogal Amazónico Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0984-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Nogal Amazónico Basic 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78875-300x300.jpg"
+  },
+  {
+    "name": "Melamina Nogal Ceniza Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78929-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Teka Limo Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/46669-300x300.jpg"
+  },
+  {
+    "name": "Melamina Lino Softwood 18mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/20828-300x300.jpg"
+  },
+  {
+    "name": "Melamina Laricina Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78986-300x300.jpg"
+  },
+  {
+    "name": "Melamina Laricina Porón 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/79171-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Mikado Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0721.jpg"
+  },
+  {
+    "name": "Melamina Grafito Softwood 18mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0570-300x300.jpg"
+  },
+  {
+    "name": "Melamina Fresno Humo Naturale 18mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78D49-300x300.jpg"
+  },
+  {
+    "name": "Melamina Concreto Fusion 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0445-1-300x300.webp"
+  },
+  {
+    "name": "Melamina Mdp Carvalo Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78917-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Castaño Blanco Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0179-300x300.jpg"
+  },
+  {
+    "name": "Melamina Enigma Naturale 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0092-300x300.jpg"
+  },
+  {
+    "name": "Melamina Sahara Naturale 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0089-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Santorini Naturale 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0087-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Acacia Arena Softwood 18mm.183x250",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0022-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Negro Naturale matt 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0904-300x300.jpg"
+  },
+  {
+    "name": "Melamina Negro Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0902-300x300.jpg"
+  },
+  {
+    "name": "Melamina Seda Notte Vesto 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1433-300x300.jpg"
+  },
+  {
+    "name": "Melamina Espresso Vesto  15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1423-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mármara Vesto 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2024/07/MEL0982-300x300.avif"
+  },
+  {
+    "name": "Melamina Jerez Mate Vesto 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0972-300x300.jpg"
+  },
+  {
+    "name": "Melamina Cendra Escandinava Vesto 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0958-300x300.jpg"
+  },
+  {
+    "name": "Melamina Legno Vesto 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0953-300x300.jpg"
+  },
+  {
+    "name": "Melamina Seda Giorno Vesto 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0935-300x300.jpg"
+  },
+  {
+    "name": "Melamina Aserrado Nórdico Vesto 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0921-300x300.jpg"
+  },
+  {
+    "name": "Melamina Awoura Vesto 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1427-300x300.jpg"
+  },
+  {
+    "name": "Melamina Rojo Colonial Soft 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78857-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Pacifico Basic 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0870-2-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Verde glaciar Basic 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/TAP0036-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Gres 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78R91-300x300.jpg"
+  },
+  {
+    "name": "Melamina Visón Basic 18mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78881-300x300.jpg"
+  },
+  {
+    "name": "Melamina Negro 18mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78853-300x300.jpg"
+  },
+  {
+    "name": "Melamina Gris 18mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/79211-300x300.jpg"
+  },
+  {
+    "name": "Melamina Grafito 18mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78802-300x300.jpg"
+  },
+  {
+    "name": "Melamina Azul Acero Soft Fusion 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78E42-300x300.jpg"
+  },
+  {
+    "name": "Melamina Aluminio 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78827-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Colina Naturale matt 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1850-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Valle Natural matt 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1841-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Sierra Textone 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1830-300x300.png"
+  },
+  {
+    "name": "Melamina Mdp Cumbre Textone 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1820-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Nogal Africano Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/46671-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Bosco 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78S13-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Magma 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78R95-300x300.jpg"
+  },
+  {
+    "name": "Melamina Teca Italia Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78941-300x300.jpg"
+  },
+  {
+    "name": "Melamina Tweed Softwood M Fusion 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1408-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Fogón Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1108-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Mortero Naturale 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1106-300x300.jpg"
+  },
+  {
+    "name": "Melamina Roble Santana Naturale 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1085-300x300.jpg"
+  },
+  {
+    "name": "Melamina Roble Antracita Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/45940-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Olmo Alpino Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/45944-300x300.jpg"
+  },
+  {
+    "name": "Melamina Nogal Amazónico Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0984-300x300.jpg"
+  },
+  {
+    "name": "Melamina Nogal Amazónico Basic 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78873-300x300.jpg"
+  },
+  {
+    "name": "Melamina Nogal Ceniza Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78927-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Negro Naturale matt 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0904-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Negro Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0902-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Teka Limo 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/46667-300x300.jpg"
+  },
+  {
+    "name": "Melamina Maple Grava Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0873-300x300.jpg"
+  },
+  {
+    "name": "Melamina Lino Softwood 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78933-300x300.jpg"
+  },
+  {
+    "name": "Melamina Laricina Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78931-300x300.jpg"
+  },
+  {
+    "name": "Melamina Laricina Porón 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/79111-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Rojo Coral Basic 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78P82-300x300.jpg"
+  },
+  {
+    "name": "Melamina Fresno Humo Naturale 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0533-300x300.webp"
+  },
+  {
+    "name": "Melamina Concreto Fusion 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0445-300x300.webp"
+  },
+  {
+    "name": "Melamina Mdp Carvalo Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78915-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Roble Milano Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/45942-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Castaño Blanco Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/46663-300x300.jpg"
+  },
+  {
+    "name": "Melamina Moscova Naturale 15x183x250",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0093-300x300.webp"
+  },
+  {
+    "name": "Melamina Enigma Naturale 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0091-300x300.jpg"
+  },
+  {
+    "name": "Melamina Sahara Naturale 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0089-300x300.jpg"
+  },
+  {
+    "name": "Melamina Santorini Naturale 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0087-300x300.jpg"
+  },
+  {
+    "name": "Melamina Acacia Arena Softwood 15mm.183x250",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0022-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Blanco Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0153-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Peral Basic 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78V45-300x300.jpg"
+  },
+  {
+    "name": "Melamina Chocolate Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78V47-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Cerezo Porón 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0335-300x300.jpg"
+  },
+  {
+    "name": "Melamina Cedro Porón 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78V39-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Mint 18X1850X2700 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL0165-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Cinza Fossil 18X1850X2700 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL0164-300x300.jpg"
+  },
+  {
+    "name": "Melamina Visón Basic 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/79153-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Moss 18X1850X2700 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL0166-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Pacifico Basic 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0870-1-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Verde glaciar Basic 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/TAP0036-300x300.jpg"
+  },
+  {
+    "name": "Melamina Negro 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78851-300x300.jpg"
+  },
+  {
+    "name": "Melamina Gris 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/79095-300x300.jpg"
+  },
+  {
+    "name": "Melamina Grafito 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78800-300x300.jpg"
+  },
+  {
+    "name": "Melamina Azul Acero Soft Fusion 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0121-300x300.jpg"
+  },
+  {
+    "name": "Melamina Aluminio 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78825-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Vienes 18X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0089-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Humo 18X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/woocommerce-placeholder-300x300.png"
+  },
+  {
+    "name": "Melamina MDP Chantilli 18X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0087-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Capuccino 18X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL0013-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Ibiza 18X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL0012-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Arena 18X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0022-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Arena 18x1850x2440 Tablemat Oferta",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/woocommerce-placeholder-300x300.png"
+  },
+  {
+    "name": "Melamina Mdp Blanco Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0152-300x300.jpg"
+  },
+  {
+    "name": "Melamina Peral Basic 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/79131-300x300.jpg"
+  },
+  {
+    "name": "Melamina Chocolate Softwood 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78923-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Cerezo Porón  15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78909-300x300.jpg"
+  },
+  {
+    "name": "Melamina Cedro Porón 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/78V25-300x300.jpg"
+  },
+  {
+    "name": "Melamina Blanco Soft 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0140-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Humo 15X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/woocommerce-placeholder-300x300.png"
+  },
+  {
+    "name": "Melamina MDP Arena 15X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0022-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Capuccino 15X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL0013-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Ibiza 15X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/06/MEL0160-300x300.jpg"
+  },
+  {
+    "name": "Melamina MDP Chantilli 15X1850X2440 Tablemat",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0087-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Roble Milano Softwood 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/02/45948-300x300.jpg"
+  },
+  {
+    "name": "Melamina Ecoplus Blanco Liso mate 18x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL0192-300x300.jpg"
+  },
+  {
+    "name": "Melamina Mdp Farola Naturale 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/03/MEL1114-300x300.webp"
+  },
+  {
+    "name": "Melamina Blanco 15mm.1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/20400-300x300.jpg"
+  },
+  {
+    "name": "Melamina Ecoplus Blanco Liso Mate 15x1830x2500",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/01/78N25-300x300.jpg"
+  },
+  {
+    "name": "MDF Melamina Blanco 1 Cara 9X2440X1520",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/woocommerce-placeholder-300x300.png"
+  },
+  {
+    "name": "Melamina Ecoplus Cerezo Basic 15x1520x2440",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/12/MEL0148-300x300.jpg"
+  },
+  {
+    "name": "Melamina Ecoplus Cava Natural 15x1220x2440",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/12/cava-300x300.jpeg"
+  },
+  {
+    "name": "Melamina Ecoplus Grafito Soft 15x1220x2440",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/12/MEL0144-300x300.jpg"
+  },
+  {
+    "name": "Melamina Ecoplus Castaño Blanco 15x1220x2440",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/12/castano-blanco-300x300.jpeg"
+  },
+  {
+    "name": "Melamina Ecoplus Teca Limo SW 15x1220x2440",
+    "category": "Melamina",
+    "image_url": "https://maderasfasco.cl/wp-content/uploads/2025/12/MEL0142-300x300.jpg"
+  }
+]
